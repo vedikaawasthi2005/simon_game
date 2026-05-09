@@ -1,0 +1,61 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    text-align: center;
+    background-color: black;
+
+
+}
+
+h1{
+    letter-spacing: 10px;
+    text-transform: uppercase;
+    padding-top: 1rem;
+}
+
+h2{
+    padding-top: 0.5rem;
+}
+
+h1,h2{
+    color: rgb(223, 223, 223);
+    font-family: "Rubik", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+.box{
+    padding-top: 1rem;
+    display: flex;
+    justify-content: center;
+}
+
+.colour{
+    border: 2px solid black;
+    width: 200px;
+    height: 200px;
+    border-radius: 10%;
+    border: 5px solid rgb(223, 223, 223);
+    margin: 5px;
+    
+}
+.red{
+    background-color: rgb(223, 27, 27);
+}
+.yellow{
+    background-color: rgb(255, 255, 44);
+}
+.green{
+    background-color: rgb(35, 255, 35);
+}
+.pink{
+    background-color: rgb(16, 16, 139);
+}
+.flash{
+    background-color: white;
+}
+.userflash{
+    background-color: green;
+}
